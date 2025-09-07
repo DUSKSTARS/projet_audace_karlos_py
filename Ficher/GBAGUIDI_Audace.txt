@@ -1,0 +1,37 @@
+ NOM: GBAGUIDI
+
+        PRENOM: Audace
+
+        SEXE: homme
+
+        DATE DE NAISSANCE: 4 mai 2000
+
+        LIEU DE NAISSANCE: cotonou
+
+        QUARTIER: ohee
+
+        VILLE: cotonou
+
+        CARRE: 30bis
+
+        CATEGORIE DE PRODUIT: .!combobox
+
+     NOM: GBAGUIDI
+
+        PRENOM: Audace
+
+        SEXE: homme
+
+        DATE DE NAISSANCE: 4mai1998
+
+        LIEU DE NAISSANCE: cotonou
+
+        QUARTIER: habitat
+
+        VILLE: cotonou
+
+        CARRE: lot 30bis
+
+        CATEGORIE DE PRODUIT: categorie des cereales
+
+    

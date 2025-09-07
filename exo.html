@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>exo_js</title>
+</head>
+<body>
+    <script>
+        let valeur = prompt('entrer un nombre compris entre 0 et 10');
+        if (valeur<0 || valeur>10){
+            alert("la valeur entrer n'est pas valide");    
+        }else{
+            for (let i=valeur; i<10; i--){
+                alert(valeur--);
+                if(valeur==0)
+                {
+                    alert("fin du message");
+                    break;
+                }
+            }
+        }
+            
+    </script>
+</body>
+</html>

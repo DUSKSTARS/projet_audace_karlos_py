@@ -1,0 +1,19 @@
+ NOM: bob
+
+        PRENOM: maley
+
+        SEXE: homme
+
+        DATE DE NAISSANCE: 4 juin 2000
+
+        LIEU DE NAISSANCE: djougou
+
+        QUARTIER: yénanwa
+
+        VILLE: cotonou
+
+        CARRE: 
+
+        CATEGORIE DE PRODUIT: categorie des viandes et poissons frais
+
+    

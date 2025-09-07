@@ -1,0 +1,19 @@
+ NOM: NOUDOSSOSSI
+
+        PRENOM: JK
+
+        SEXE: homme
+
+        DATE DE NAISSANCE: 13 mars 2003
+
+        LIEU DE NAISSANCE: lome
+
+        QUARTIER: ........
+
+        VILLE: lome
+
+        CARRE: .........
+
+        CATEGORIE DE PRODUIT: categorie des viandes et poissons frais
+
+    

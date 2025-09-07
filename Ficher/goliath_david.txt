@@ -1,0 +1,19 @@
+ NOM: goliath
+
+        PRENOM: david
+
+        SEXE: homme
+
+        DATE DE NAISSANCE: 19 mars 2001
+
+        LIEU DE NAISSANCE: cote d'ivoire
+
+        QUARTIER: habitat
+
+        VILLE: cotonou
+
+        CARRE: 
+
+        CATEGORIE DE PRODUIT: categorie des viandes et poissons frais
+
+    

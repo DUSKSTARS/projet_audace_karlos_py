@@ -1,0 +1,19 @@
+ NOM: fg
+
+        PRENOM:  fhn
+
+        SEXE: femme
+
+        DATE DE NAISSANCE:  gbrb
+
+        LIEU DE NAISSANCE: bgr
+
+        QUARTIER: 
+
+        VILLE: 
+
+        CARRE: 
+
+        CATEGORIE DE PRODUIT: categorie des condiments
+
+    

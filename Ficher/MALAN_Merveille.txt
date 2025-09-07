@@ -1,0 +1,145 @@
+ NOM: MALAN
+
+        PRENOM: Merveille
+
+        SEXE: femme
+
+        DATE DE NAISSANCE: 19 juin 2002
+
+        LIEU DE NAISSANCE: cotonou
+
+        QUARTIER: midombo
+
+        VILLE: cotonou
+
+        CARRE: 
+
+        CATEGORIE DE PRODUIT: categorie des viandes et poissons frais
+
+     NOM: MALAN
+
+        PRENOM: Merveille
+
+        SEXE: femme
+
+        DATE DE NAISSANCE: 19 juin 2002
+
+        LIEU DE NAISSANCE: cotonou
+
+        QUARTIER: midombo
+
+        VILLE: cotonou
+
+        CARRE: 
+
+        CATEGORIE DE PRODUIT: categorie des viandes et poissons frais
+
+     NOM: MALAN
+
+        PRENOM: Merveille
+
+        SEXE: femme
+
+        DATE DE NAISSANCE: 19 juin 2002
+
+        LIEU DE NAISSANCE: cotonou
+
+        QUARTIER: midombo
+
+        VILLE: cotonou
+
+        CARRE: 
+
+        CATEGORIE DE PRODUIT: categorie des viandes et poissons frais
+
+     NOM: MALAN
+
+        PRENOM: Merveille
+
+        SEXE: femme
+
+        DATE DE NAISSANCE: 19 juin 2002
+
+        LIEU DE NAISSANCE: cotonou
+
+        QUARTIER: midombo
+
+        VILLE: cotonou
+
+        CARRE: 
+
+        CATEGORIE DE PRODUIT: categorie des viandes et poissons frais
+
+     NOM: MALAN
+
+        PRENOM: Merveille
+
+        SEXE: femme
+
+        DATE DE NAISSANCE: 19 juin 2002
+
+        LIEU DE NAISSANCE: cotonou
+
+        QUARTIER: midombo
+
+        VILLE: cotonou
+
+        CARRE: 
+
+        CATEGORIE DE PRODUIT: categorie des viandes et poissons frais
+
+     NOM: MALAN
+
+        PRENOM: Merveille
+
+        SEXE: femme
+
+        DATE DE NAISSANCE: 19 juin 2002
+
+        LIEU DE NAISSANCE: cotonou
+
+        QUARTIER: midombo
+
+        VILLE: cotonou
+
+        CARRE: 
+
+        CATEGORIE DE PRODUIT: categorie des viandes et poissons frais
+
+     NOM: MALAN
+
+        PRENOM: Merveille
+
+        SEXE: femme
+
+        DATE DE NAISSANCE: 19 juin 2002
+
+        LIEU DE NAISSANCE: cotonou
+
+        QUARTIER: midombo
+
+        VILLE: cotonou
+
+        CARRE: 
+
+        CATEGORIE DE PRODUIT: categorie des viandes et poissons frais
+
+     NOM: MALAN
+
+        PRENOM: Merveille
+
+        SEXE: femme
+
+        DATE DE NAISSANCE: 19 juin 2002
+
+        LIEU DE NAISSANCE: cotonou
+
+        QUARTIER: midombo
+
+        VILLE: cotonou
+
+        CARRE: 
+
+        CATEGORIE DE PRODUIT: categorie des viandes et poissons frais
+
+    
